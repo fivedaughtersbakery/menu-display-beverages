@@ -14,7 +14,7 @@
   const ADD_PATH   = './addons.json';
   // Real-time availability overrides — written by admin page, read directly from
   // the raw GitHub URL so changes propagate within minutes without a full deploy.
-  const OVERRIDES_URL = `https://raw.githubusercontent.com/jwal7000/menu-display-beverages/main/public/overrides-${LOC}.json`;
+  const OVERRIDES_URL = `https://raw.githubusercontent.com/fivedaughtersbakery/menu-display-beverages/main/public/overrides-${LOC}.json`;
   const REFRESH    = 5 * 60 * 1000;  // 5 minutes (full menu)
   const OV_REFRESH = 60 * 1000;      // 1 minute  (availability overrides)
 
