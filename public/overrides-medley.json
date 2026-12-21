@@ -1,26 +1,10 @@
 {
-  "_updated_at": "2026-11-18T17:09:43.460Z",
+  "_updated_at": "2026-12-21T19:36:16.000Z",
   "sold_out_today": [],
   "sold_out_today_expires": null,
   "sold_out_indefinite": [
-    "Pumpkin Spice Latte",
     "Spindrift Sparkling Water",
-    "Espresso",
-    "Americano",
-    "Cappuccino",
-    "Latte",
-    "Vanilla Latte",
-    "Caramel Latte",
-    "Honey Latte",
-    "Mocha Latte",
-    "Cold Brew",
-    "Canned Iced Nitro",
-    "Canned Oat Nitro",
-    "Canned Chocolate Oat Nitro",
-    "Matcha Latte",
-    "Chai Tea Latte",
-    "Hot Chocolate",
-    "Steamer",
+    "Pumpkin Spice Latte",
     "Fallin' for Toffee Latte"
   ]
 }
