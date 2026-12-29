@@ -1,6 +1,6 @@
 {
   "_note": "Beverage menu items not accessible via Square's standard catalog API. Edit this file to update items/prices. Set available:false to hide an item from the display.",
-  "_last_updated": "2026-09-24",
+  "_last_updated": "2026-12-29",
   "sections": [
     {
       "name": "ESPRESSO",
@@ -53,8 +53,8 @@
     {
       "name": "SEASONAL DRINKS",
       "items": [
-        { "name": "Fallin' for Toffee Latte", "price": "$6.50", "available": true },
-        { "name": "Pumpkin Spice Latte",      "price": "$6.50", "available": true }
+        { "name": "Peppermint Mocha Latte", "price": "$6.50", "available": true },
+        { "name": "Frosted Cookie Latte",   "price": "$6.50", "available": true }
       ]
     },
     {
